@@ -3,9 +3,9 @@
 # ACDS Network Navigator — Fleet Onboarding
 
 Welcome to Network Navigator Onboarding. The Network Navigators are here !!  
--
--
-*May the seas lie smooth before you. May a gentle breeze forever fill your sails.*
+
+
+--*May the seas lie smooth before you. May a gentle breeze forever fill your sails.*
 
 ---
 
