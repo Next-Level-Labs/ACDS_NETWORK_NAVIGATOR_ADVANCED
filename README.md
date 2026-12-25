@@ -19,7 +19,7 @@ The **ACDS Network Navigator** browser suite comes in four specialized builds de
 | Vessel | Role & Focus | Best For |
 | :--- | :--- | :--- |
 | **[Dreadnought](https://github.com/Next-Level-Labs/acds_network_navigator_dreadnought)** | **Heavy Security & Forensics** — Advanced security presentation and near-forensic details of network events and anomalies. | Advanced users who want to see deeper into the ACTUAL bits and bytes this is you best one at the moment | 
-| **[Ironclad](https://github.com/Next-Level-Labs/acds_network_navigator_ironclad)** | **Alternate Heavy Build** — Brother codebase to Dreadnought with a distinct interface layout and workflow feel. |  Advanced users who want to see deeper into the ACTUAL bits and bytes this is the Dreadnuoghts brother |
+| **[Ironclad](https://github.com/Next-Level-Labs/acds_network_navigator_ironclad)** | **Alternate Heavy Build** — Brother codebase to Dreadnought with a distinct interface layout and workflow feel. |  Advanced users who want to see deeper into the ACTUAL bits and bytes this is the Dreadnoughts with some difference in some HUD parts. |
 | **[Recon](https://github.com/Next-Level-Labs/acds_network_navigator_recon)** | **Ultra Fast Light Weight C GTK runtime engine.  The fastest Network Navigator ** - Lightweight, fast interface featuring sliding drawers, split-screen views, and interactive voice/text AI. | Beginner to advanced users wanting a nimble, AI-driven daily browser. | 
 | **[Scout](https://github.com/Next-Level-Labs/acds_network_navigator_scout)** | **Agile Voice & Text Assistant** — — Displays security events and issues in a cleaner, easier-to-read format with deeper AI explanations. | Users who want clear, contextual AI breakdowns of what an event or anomaly means.  |
 
